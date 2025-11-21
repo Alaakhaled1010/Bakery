@@ -1,0 +1,782 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: "Alegreya", serif;
+
+}
+
+.container {
+    padding-block: 90px;
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+
+
+/* start nav */
+#nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+}
+
+
+
+#nav .container {
+    padding-top: 30px;
+
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.nav-img {
+    width: 35%;
+
+}
+
+.nav-menu {
+    width: 50%;
+    /* height: 30px; */
+
+}
+
+.nav-img img {
+    width: 30%;
+}
+
+.nav-menu li a {
+    text-decoration: none;
+    font-size: 20px;
+    color: RGB(224, 198, 144);
+    font-size: 18px;
+    line-height: 31px;
+
+}
+
+.nav-menu li a:hover {
+    color: #FFFFFF;
+}
+
+.nav-menu ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100%;
+    line-height: 31px;
+    /* margin-bottom: 10px; */
+}
+
+
+
+/* End nav */
+
+/*  start Home */
+#Home {
+    background: linear-gradient(rgba(0, 0, 0, 0.519)),
+        url("../img/drew-coffman-1872.jpg");
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+/* .container {
+    padding-block: 90px;
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+} */
+
+
+
+.home-content {
+    margin: auto;
+    width: 50%;
+    text-align: center;
+    padding-top: 150px;
+}
+
+.home-content h1 {
+    color: beige;
+    font-size: 76px;
+    line-height: 91px;
+    margin: 0px 0px 18px;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.home-content p {
+    color: beige;
+    line-height: 45px;
+    margin: 10px 0px 0px;
+    font-size: 20px;
+    text-transform: capitalize;
+}
+
+.home-content button {
+    padding: 20px 30px;
+    border-radius: 10px;
+    border: none;
+    background-color: #8e7754;
+    color: beige;
+    font-size: 16px;
+    margin-right: 10px;
+    margin-top: 30px;
+    transition: 0.3s;
+
+
+}
+
+.home-content button:hover {
+    background-color: #FFFFFF;
+    color: #303030;
+}
+
+.home-content .contact-btn {
+    background-color: transparent;
+    border: 2px solid white;
+
+}
+
+/* End home */
+/* ######################################################################################## */
+/* about */
+
+
+#about .about-img {
+    width: 50%;
+    float: left;
+    margin-top: 50px;
+}
+
+
+#about .about-img img {
+    width: 93%;
+    margin-right: 50px;
+}
+
+#about .content {
+    width: 50%;
+    float: left;
+    margin-bottom: 50px;
+
+}
+
+#about .about-title {
+    margin-top: 65px;
+    margin-left: 40px;
+}
+
+#about .about-title h2 {
+    font-size: 32px;
+    line-height: 45px;
+    margin: 0 0 25px;
+    color: #303030;
+}
+
+#about .about-title p {
+    font-size: 17px;
+    line-height: 32px;
+    color: #686868;
+}
+.content .list {
+        margin-left: 40px;
+
+}
+
+.icon-list .fa-envira {
+    color: #FFFFFF;
+    line-height: 44px;
+    margin: 0px 10px 0px 0px;
+    padding: 0px;
+    font-size: 25px;
+    display: inline-block;
+    border-radius: 50%;
+    justify-content: center;
+    background-color: #8e7754;
+    width: 40px;
+
+}
+
+.icon-list .fa-envira:hover {
+    background-color: #F8F8F8;
+    color: #8e7754;
+}
+
+
+.icon-list .fa-users {
+    color: #FFFFFF;
+    line-height: 44px;
+    margin: 0px 10px 0px 0px;
+    padding: 0px;
+    font-size: 25px;
+    display: inline-block;
+    border-radius: 50%;
+    justify-content: center;
+    background-color: #8e7754;
+    width: 40px;
+}
+
+.icon-list .fa-users:hover {
+    background-color: #F8F8F8;
+    color: #8e7754;
+}
+
+.icon-list .fa-heart {
+    color: #FFFFFF;
+    line-height: 44px;
+    margin: 0px 10px 0px 0px;
+    padding: 0px;
+    font-size: 25px;
+    display: inline-block;
+    border-radius: 50%;
+    justify-content: center;
+    background-color: #8e7754;
+    width: 40px;
+}
+
+.fa-heart:hover {
+    background-color: #F8F8F8;
+    color: #8e7754;
+}
+
+.icon-list .fa-check {
+    color: #FFFFFF;
+    line-height: 44px;
+    margin: 0px 10px 0px 0px;
+    padding: 0px;
+    font-size: 25px;
+    display: inline-block;
+    border-radius: 50%;
+    justify-content: center;
+    background-color: #8e7754;
+    width: 40px;
+}
+
+.fa-check:hover {
+    background-color: #F8F8F8;
+    color: #8e7754;
+}
+
+
+
+
+#about .list li {
+    margin-block: 20px;
+    font-size: 17px;
+    line-height: 32px;
+    color: #686868;
+}
+
+/* End about */
+/* ######################################################################################## */
+
+
+/* start location */
+
+#location {
+    background-color: #F8F8F8;
+}
+
+#location .about-img-location {
+    width: 50%;
+    float: right;
+    margin-top: 50px;
+    text-align: left;
+}
+
+#location .about-img-location img {
+    width: 95%;
+    margin-left: 40px;
+
+}
+
+#location .about-title-location {
+    width: 50%;
+    float: left;
+    margin-top: 100px;
+
+}
+
+#location .about-title-location h2 {
+    font-size: 32px;
+    line-height: 45px;
+    margin: 0 0 25px;
+    color: #303030;
+}
+
+#location .about-title-location p {
+    font-size: 17px;
+    line-height: 32px;
+    color: #686868;
+    line-height: 35px;
+}
+
+/* End location */
+
+/* ######################################################################################## */
+
+
+/* start baking */
+#baking {
+    text-align: center;
+
+}
+
+#baking .container h3 {
+    font-size: 30px;
+    color: #303030;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+#baking .container p {
+    color: #888888;
+    font-size: 17px;
+    font-weight: 400;
+    margin-bottom: 40px;
+
+}
+
+.container-baking {
+    width: 33%;
+    float: left;
+    padding-inline: 40px;
+    display: flex;
+
+}
+
+.content-baking img {
+    width: 120%;
+}
+
+.content-baking h4 {
+    color: #303030;
+    font-size: 22px;
+    line-height: 30px;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.content-baking p {
+    color: #686868;
+    font-size: 17px;
+    line-height: 35px;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 30px;
+
+}
+
+.clearfix {
+    clear: both;
+}
+
+/* End  baking*/
+
+/* ######################################################################################## */
+
+/* start contact-us */
+
+#contact-us .container {
+    display: flex;
+}
+
+#contact-us {
+    background-color: #F8F8F8;
+}
+
+
+#contact-us .img-contact-us {
+
+    width: 50%;
+    float: right;
+    margin-top: 50px;
+    text-align: left;
+
+}
+
+#contact-us .img-contact-us img {
+    width: 100%;
+    margin-left: 30px;
+    display: block;
+
+
+}
+
+
+.content-contact-us {
+    width: 50%;
+    float: left;
+    margin-top: 60px;
+    display: block;
+
+}
+
+.title-contact-us {
+    margin-top: 0px;
+}
+
+.title-contact-us h2 {
+    margin: 0px 0px 30px;
+    padding: 0;
+    color: #303030;
+    font-size: 32px;
+    line-height: 44px;
+    font-weight: 400;
+}
+
+.title-contact-us p {
+    color: #686868;
+    font-size: 17px;
+    line-height: 31px;
+    margin: 0px;
+    padding: 20px;
+    font-weight: 400;
+}
+
+.title-contact-us span {
+    color: #686868;
+    font-size: 17px;
+    line-height: 31px;
+    margin-top: 30px;
+    padding: 15px 0px 15px 52px;
+    font-weight: 400;
+
+}
+
+.details-contact-us {
+    color: #686868;
+    font-size: 17px;
+    line-height: 31px;
+    margin-right: 40px;
+    padding: 15px 0px 15px 60px;
+    font-weight: 400;
+}
+
+.icon-list .fa-map {
+    color: #FFFFFF;
+    line-height: 44px;
+    margin: 10px;
+    padding: 0px;
+    font-size: 18px;
+    font-weight: 500;
+
+    display: inline-block;
+    border-radius: 50%;
+    justify-content: center;
+    background-color: #8e7754;
+    width: 40px;
+}
+
+.fa-map:hover {
+    background-color: #F8F8F8;
+    color: #8e7754;
+}
+
+.icon-list .fa-phone {
+    color: #FFFFFF;
+    line-height: 44px;
+    margin: 10px;
+    padding: 0px;
+    font-size: 20px;
+    display: inline-block;
+    border-radius: 50%;
+    justify-content: center;
+    background-color: #8e7754;
+    width: 40px;
+}
+
+.fa-phone:hover {
+    background-color: #F8F8F8;
+    color: #8e7754;
+}
+
+.icon-list .fa-headphones {
+    color: #FFFFFF;
+    line-height: 44px;
+    margin: 10px;
+    padding: 0px;
+    font-size: 25px;
+    display: inline-block;
+    border-radius: 50%;
+    justify-content: center;
+    background-color: #8e7754;
+    width: 40px;
+}
+
+.fa-headphones:hover {
+    background-color: #F8F8F8;
+    color: #8e7754;
+}
+
+.icon-list .fa-envelope {
+    color: #FFFFFF;
+    line-height: 44px;
+    margin: 10px;
+    padding: 0px;
+    font-size: 25px;
+    display: inline-block;
+    border-radius: 50%;
+    justify-content: center;
+    background-color: #8e7754;
+    width: 40px;
+}
+
+.fa-envelope:hover {
+    background-color: #F8F8F8;
+    color: #8e7754;
+}
+
+
+/* End contact-us */
+/* ############################################################################ */
+
+/* start Footer */
+#footer {
+    background-color: #403D38;
+}
+
+.parent {
+    float: left;
+    width: 25%;
+    padding-inline: 40px;
+}
+
+.About-us {
+    color: #969696;
+    font-size: 16px;
+    line-height: 31px;
+    margin: 0px;
+    padding: 0px;
+    font-weight: 400;
+
+}
+
+.About-us h4 {
+    color: #FFFFFF;
+    font-size: 18px;
+    line-height: 24px;
+    margin: 0px 0px 25px;
+    padding: 0px;
+    font-weight: 400;
+}
+
+.About-us p {
+    color: #969696;
+    font-size: 16px;
+    line-height: 30px;
+    margin: 0px 0px 20px;
+    padding: 0px;
+    font-weight: 400;
+
+}
+
+.why-we-are-special {
+
+    color: #969696;
+    font-size: 16px;
+    line-height: 31px;
+    margin: 0px;
+    padding: 0px;
+    font-weight: 400;
+}
+
+.why-we-are-special h4 {
+    color: #FFFFFF;
+    font-size: 18px;
+    line-height: 24px;
+    margin: 0px 0px 25px;
+    padding: 0px;
+    font-weight: 400;
+}
+
+.why-we-are-special li {
+    color: #969696;
+    font-size: 16px;
+    line-height: 31px;
+    margin: 0px 0px 6px;
+    padding: 0px 0px 7px;
+    font-weight: 400;
+}
+
+.opining-hours {
+
+    color: #969696;
+    font-size: 16px;
+    line-height: 31px;
+    margin: 0px;
+    padding: 0px;
+    font-weight: 400;
+}
+
+.opining-hours h4 {
+    color: #FFFFFF;
+    font-size: 18px;
+    line-height: 24px;
+    margin: 0px 0px 25px;
+    padding: 0px;
+    font-weight: 400;
+}
+
+.opining-hours li {
+    color: #969696;
+    font-size: 16px;
+    line-height: 31px;
+    margin: 0px 0px 6px;
+    padding: 0px 0px 7px;
+    font-weight: 400;
+}
+
+.contact-details {
+
+    color: #969696;
+    font-size: 16px;
+    line-height: 31px;
+    margin: 0px;
+    padding: 0px;
+    font-weight: 400;
+}
+
+.contact-details h4 {
+
+    color: #FFFFFF;
+    font-size: 18px;
+    line-height: 24px;
+    margin: 0px 0px 25px;
+    padding: 0px;
+    font-weight: 400;
+}
+
+.contact-details li {
+    color: #969696;
+    font-size: 16px;
+    line-height: 31px;
+    margin: 0px 0px 6px;
+    padding: 0px 0px 7px;
+    font-weight: 400;
+}
+
+
+.container .footer-img {
+    background-color: #353330;
+
+}
+
+.footer-img {
+    margin: 0px;
+    padding: 50px 0px 40px;
+    text-align: center;
+    background-color: #303030;
+
+}
+
+.footer-img img {
+    text-align: center;
+}
+
+.footer-img p {
+    color: #777777;
+    font-size: 15px;
+    line-height: 27px;
+    margin: 5px 0px 0px;
+    padding: 0px;
+}
+
+.icon-list-social {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.social-icons .fa-facebook {
+    color: #FFFFFF;
+    line-height: 44px;
+    margin: 10px;
+    padding: 0px;
+    font-size: 25px;
+    display: inline-block;
+    border-radius: 50%;
+    justify-content: center;
+    background-color: #8e7754;
+    width: 50px;
+}
+
+.fa-facebook:hover {
+    background-color: RGB(59, 89, 152);
+    color: #FFFFFF;
+}
+
+
+.social-icons .fa-google {
+    color: #FFFFFF;
+    line-height: 44px;
+    margin: 10px;
+    padding: 0px;
+    font-size: 25px;
+    display: inline-block;
+    border-radius: 50%;
+    justify-content: center;
+    background-color: #8e7754;
+    width: 50px;
+}
+
+.fa-google:hover {
+    background-color: RGB(221, 75, 57);
+    color: #FFFFFF;
+}
+
+
+.social-icons .fa-linkedin {
+    color: #FFFFFF;
+    line-height: 44px;
+    margin: 10px;
+    padding: 0px;
+    font-size: 25px;
+    display: inline-block;
+    border-radius: 50%;
+    justify-content: center;
+    background-color: #8e7754;
+    width: 50px;
+}
+
+.fa-linkedin:hover {
+    background-color: RGB(0, 123, 181);
+    color: #FFFFFF;
+}
+
+
+
+.social-icons .fa-twitter {
+    color: #FFFFFF;
+    line-height: 44px;
+    margin: 10px;
+    padding: 0px;
+    font-size: 25px;
+    display: inline-block;
+    border-radius: 50%;
+    justify-content: center;
+    background-color: #8e7754;
+    width: 50px;
+}
+
+.fa-twitter:hover {
+    background-color: RGB(0, 172, 237);
+    color: #FFFFFF;
+}
+
+
+
+
+
+/* End Footer */
+/* ####################################################################################################### */
